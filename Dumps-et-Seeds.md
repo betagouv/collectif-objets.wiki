@@ -1,0 +1,21 @@
+# Dump de la base de données de staging
+
+```sh
+# Dans un terminal
+scalingo --app collectif-objets-staging db-tunnel SCALINGO_POSTGRESQL_URL
+
+# Dans un second terminal
+./scripts/pg_dump_data_anonymous.sh postgres://collectif_o_9999:XXXXX@localhost:10000/collectif_o_9999 tmp/dump.pgsql
+
+# Le dump peut alors être importé en local
+dropdb collectif_objets_dev && createdb collectif_objets_dev
+rake db:schema:load
+./scripts/pg_restore_data.sh collectif_objets_dev tmp/dump.pgsql
+```
+
+# Recréer le fichier `seeds.pgsql` pour les Review Apps
+
+- Créer et importer un dump de staging (voir section précédente)
+- lancer `rails runner "Commune.where(status: [:started, :completed]).update_all(status: :inactive)"`
+- créer le dump de seeds via `./scripts/pg_dump_data_anonymous.sh collectif_objets_dev tmp/seeds.pgsql`
+- uploader `tmp/seeds.pgsql` sur le bucket S3 `collectif-objets-public`, par exemple avec Cyberduck
