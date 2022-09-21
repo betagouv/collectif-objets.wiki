@@ -1,4 +1,4 @@
-# Dump de la base de données de staging
+## Dump de la base de données de staging
 
 ```sh
 # Dans un terminal
@@ -13,7 +13,7 @@ rake db:schema:load
 ./scripts/pg_restore_data.sh collectif_objets_dev tmp/dump.pgsql
 ```
 
-# Recréer le fichier `seeds.pgsql` pour les Review Apps
+## Recréer le fichier `seeds.pgsql` pour les Review Apps
 
 - Créer et importer un dump de staging (voir section précédente)
 - lancer `rails runner "Commune.where(status: [:started, :completed]).update_all(status: :inactive)"`
