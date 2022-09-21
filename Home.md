@@ -5,3 +5,4 @@ Veuillez d'abord lire le [README](https://github.com/betagouv/collectif-objets/#
 Ici se trouvent des documentations pour des sujets avancés :
 
 - [Dumps et Seeds](Dumps-et-Seeds)
+- [Configuration des buckets S3 sur Scaleway](Configuration-des-buckets-S3-sur-Scaleway)
