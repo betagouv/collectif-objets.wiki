@@ -9,6 +9,7 @@ Voici une liste de tâches à remplir pour préparer une astreinte sereine :
 - [ ] se présenter aux membres de l'équipe, déclarer les dates et horaires d'astreinte et les moyens de contact
 - [ ] demander un compte admin en prod et en staging
 - [ ] faire tourner le projet en local, [cf README/installation](https://github.com/betagouv/collectif-objets/#readme)
+- [ ] récupérer la variable d'env RAILS_MASTER_KEY depuis l'app de prod scalingo (ou un membre de l'équipe) et la définir dans `config/master.key`
 - [ ] faire un tour des principales fonctionnalités de l'appli en tant que commune et conservateur
 
 Optionnel : 
