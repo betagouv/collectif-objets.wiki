@@ -8,9 +8,8 @@ scalingo --app collectif-objets-staging db-tunnel SCALINGO_POSTGRESQL_URL
 ./scripts/pg_dump_data_anonymous.sh postgres://collectif_o_9999:XXXXX@localhost:10000/collectif_o_9999 tmp/dump.pgsql
 
 # Le dump peut alors être importé en local
-dropdb collectif_objets_dev && createdb collectif_objets_dev
-rake db:schema:load
-./scripts/pg_restore_data.sh collectif_objets_dev tmp/dump.pgsql
+rails db:drop db:create db:schema:load
+pg_restore --data-only --no-owner --no-privileges --no-comments --dbname=collectif_objets_dev tmp/dump.pgsql
 ```
 
 ## Recréer le fichier `seeds.pgsql` pour les Review Apps

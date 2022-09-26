@@ -4,8 +4,9 @@ Veuillez d'abord lire le [README](https://github.com/betagouv/collectif-objets/#
 
 Ici se trouvent des documentations pour des sujets avancés :
 
-- [Dumps et Seeds](Dumps-et-Seeds)
-- [Configuration des buckets S3 sur Scaleway](Configuration-des-buckets-S3-sur-Scaleway)
-- [Origines des données, transformations et stockage](Origines-des-données,-transformations-et-stockage)
-- [Intégration du Design Système de l'État Français (DSFR)](Int%C3%A9gration-du-Design-Syst%C3%A8me-de-l'%C3%89tat-Fran%C3%A7ais-(DSFR))
-- [Astreinte, autorisations et accès](Astreinte,-autorisations-et-acc%C3%A8s)
+- [Premiers pas](premiers-pas)
+- [Dumps et Seeds](dumps)
+- [Configuration des buckets S3 sur Scaleway](buckets-s3)
+- [Origines des données, transformations et stockage](donnees)
+- [Intégration du Design Système de l'État Français (DSFR)](dsfr)
+- [Astreinte, autorisations et accès](astreinte)
