@@ -5,7 +5,7 @@ Voici une liste de tâches à remplir pour préparer une astreinte sereine :
 - [x] demander un accès aux projets sur sentry.incubateur.net
 - [ ] vérifier que les notifications mail Sentry sont activées
 - [ ] activer le 2FA sur GitHub et Sentry
-- [ ] demander à être ajouté aux chaînes Mattermost `~projet-collectif_objets` et `~projet-collectif_objets-dev` dans l'espace AtNumCulture
+- [x] demander à être ajouté aux chaînes Mattermost `~projet-collectif_objets` et `~projet-collectif_objets-dev` dans l'espace AtNumCulture
 - [ ] se présenter aux membres de l'équipe, déclarer les dates et horaires d'astreinte et les moyens de contact
 - [x] demander un compte admin en prod et en staging
 - [x] faire tourner le projet en local, [cf README/installation](https://github.com/betagouv/collectif-objets/#readme)
