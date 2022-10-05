@@ -6,7 +6,7 @@ Voici une liste de tâches à remplir pour préparer une astreinte sereine :
 - [ ] vérifier que les notifications mail Sentry sont activées
 - [ ] activer le 2FA sur GitHub et Sentry
 - [x] demander à être ajouté aux chaînes Mattermost `~projet-collectif_objets` et `~projet-collectif_objets-dev` dans l'espace AtNumCulture
-- [ ] se présenter aux membres de l'équipe, déclarer les dates et horaires d'astreinte et les moyens de contact
+- [x] se présenter aux membres de l'équipe, déclarer les dates et horaires d'astreinte et les moyens de contact
 - [x] demander un compte admin en prod et en staging
 - [x] faire tourner le projet en local, [cf README/installation](https://github.com/betagouv/collectif-objets/#readme)
 - [ ] exécuter `scalingo --app collectif-objets-prod --region osc-secnum-fr1 env-get RAILS_MASTER_KEY > config/master.key`
