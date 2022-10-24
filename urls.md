@@ -23,3 +23,11 @@
 - [SendinBlue - Campagnes et mails transactionnel](https://my.sendinblue.com/) : compte partagé `collectifobjets@beta.gouv.fr`
 - [Scaleway - buckets S3](https://console.scaleway.com/)
 - [NextCloud sur Ethibox](https://collectif-objets-cloud.ethibox.fr/)
+
+## Config DNS & Serveurs Mails
+
+- La configuration des domaines en .beta.gouv.fr est gérée par l'équipe transverse de beta.gouv.fr
+- Idem pour les domaines en `.incubateur.net`
+- L'adresse collectifobjets@beta.gouv.fr est une liste de diffusion beta.gouv.fr, elle se gère depuis le mattermost de beta cf https://doc.incubateur.net/communaute/travailler-a-beta-gouv/jutilise-les-outils-de-la-communaute/outils/liste-de-diffusion-et-adresses-de-contact#la-commande-mattermost-emails
+- L'adresse support@collectif-objets.beta.gouv.fr est gérée en délégation de service par l'incubateur du ministère de la Culture (référent : Ned Baldessin). 
+- Idem pour tout le sous-domaine collectif-objets.beta.gouv.fr
