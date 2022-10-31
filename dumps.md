@@ -18,3 +18,7 @@ pg_restore --data-only --no-owner --no-privileges --no-comments --dbname=collect
 - lancer `rails runner "Commune.where(status: [:started, :completed]).update_all(status: :inactive)"`
 - créer le dump de seeds via `./scripts/pg_dump_data_anonymous.sh collectif_objets_dev tmp/seeds.pgsql`
 - uploader `tmp/seeds.pgsql` sur le bucket S3 `collectif-objets-public`, par exemple avec Cyberduck
+
+## Tester l'import en local
+
+- `rails db:reset` : détruit puis recréé les bases locales, charge le schéma puis les seeds qui se téléchargent depuis le bucket S3 `collectif-objets-public`
