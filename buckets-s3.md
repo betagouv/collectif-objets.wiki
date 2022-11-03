@@ -2,8 +2,13 @@
 
 Les buckets de photos uploadés doivent être configurés pour le CORS
 
-TODO doc
+cf https://www.scaleway.com/en/docs/storage/object/api-cli/setting-cors-rules/
 
+```sh
+aws s3api put-bucket-cors --bucket collectif-objets-development2 --cors-configuration file://scripts/s3buckets/cors-development.json
+aws s3api put-bucket-cors --bucket collectif-objets-staging2 --cors-configuration file://scripts/s3buckets/cors-staging.json
+aws s3api put-bucket-cors --bucket collectif-objets-production --cors-configuration file://scripts/s3buckets/cors-production.json
+```
 
 ## Buckets où tous les fichiers sont publics
 
