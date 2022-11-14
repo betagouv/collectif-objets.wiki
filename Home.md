@@ -11,3 +11,4 @@ Ici se trouvent des documentations pour des sujets avancés :
 - [Configuration des buckets S3 sur Scaleway](buckets-s3)
 - [Origines des données, transformations et stockage](donnees)
 - [Intégration du Design Système de l'État Français (DSFR)](dsfr)
+- [Photos overrides](photo_overrides)
