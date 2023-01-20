@@ -33,6 +33,42 @@ Cette application est hébergée sur Fly.io car le déploiement y est très simp
 
 ### Processus technique de mise à jour
 
-1. depuis `pop-scraper` lancer un scrap de la base palissy : `poetry run scrapy crawl pop_api -a base_pop=palissy -s LOG_LEVEL=INFO`
-2. depuis `pop-scraper` lancer un scrap de la base merimee : `poetry run scrapy crawl pop_api -a base_pop=merimee -s LOG_LEVEL=INFO`
-3. depuis `collectif-objets-datasette` reconstruire la base sqlite : ``
+1. depuis `pop-scraper` lancer un scrap des bases palissy et merimee 
+
+```sh
+poetry run scrapy crawl pop_api -a base_pop=palissy -s LOG_LEVEL=INFO
+poetry run scrapy crawl pop_api -a base_pop=merimee -s LOG_LEVEL=INFO
+
+# optional to follow progress : 
+# total_lines=327695; while true; do lines=$(wc -l tmp/merimee.csv | awk '{print $1}'); printf "Progress: %.2f%%\n" $(echo "$lines/$total_lines*100" | bc -l); sleep 1; done
+
+ls tmp/
+# should look like
+# 826M Jan 20 08:55 merimee.csv
+# 269M Jan 20 08:55 merimee_to_memoire.csv
+# 367M Jan 20 08:44 palissy.csv
+#  81M Jan 20 08:44 palissy_to_memoire.csv
+# 2.0M Jan 20 08:44 palissy_to_merimee.csv
+```
+
+2. reimporter les données des mairies
+
+TODO
+
+2. depuis `collectif-objets-datasette` 
+
+importer les données scrappées dans data_scrapped
+
+```sh
+make prepare_sqlite
+make deploy
+```
+
+3. depuis `collectif-objets`
+
+```sh
+scalingo --app collectif-objets-prod --region osc-secnum-fr1 run \ 
+  rails runner Synchronizer::SynchronizeObjetsJob.perform_inline
+```
+
+TODO edifices
