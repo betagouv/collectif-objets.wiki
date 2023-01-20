@@ -4,6 +4,8 @@
 
 ![Schéma d'infrastructure général](https://github.com/betagouv/collectif-objets/raw/main/doc/infrastructure.drawio.svg)
 
+[éditer](https://app.diagrams.net/#Uhttps%3A%2F%2Fgithub.com%2Fbetagouv%2Fcollectif-objets%2Fraw%2Fmain%2Fdoc%2Finfrastructure.drawio.svg)
+
 ## Données produites et stockées
 
 La plupart des données stockées sur Collectif Objets sont publiques. Les exceptions sont :
