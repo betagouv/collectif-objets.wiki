@@ -68,7 +68,7 @@ make deploy
 
 ```sh
 scalingo --app collectif-objets-prod --region osc-secnum-fr1 run \ 
-  rails runner Synchronizer::SynchronizeObjetsJob.perform_inline
+  rails runner "Synchronizer::SynchronizeObjetsJob.perform_inline({'interactive' => true})"
 ```
 
 TODO edifices
