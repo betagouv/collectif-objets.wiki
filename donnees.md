@@ -23,7 +23,7 @@ Les données sur les conservateurs nous ont été transmises personnellement via
 
 Pour les données de service-public.fr nous utilisons [BaseAdresseNationale/annuaire-api](https://github.com/BaseAdresseNationale/annuaire-api). C'est un outil qui récupère et parse les exports XML de service-public.fr.
 
-Pour les données de POP (Palissy) nous devons pour l'instant les scrapper. L'export publié sur data.gouv.fr n'est pas assez complet pour nos besoins, il manque beaucoup de colonnes. Il n'est pas mis à jour fréquemment. Le code du scraper POP est disponible sur le repo GitHub [pop-scraper](https://github.com/adipasquale/pop-scraper). Il tourne sur la plateforme SaaS [Zyte](https://app.zyte.com/)
+Pour les données de POP (Palissy) nous devons pour l'instant les scrapper. L'export publié sur data.gouv.fr n'est pas assez complet pour nos besoins, il manque beaucoup de colonnes. Il n'est pas mis à jour fréquemment. Le code du scraper POP est disponible sur le repo GitHub [pop-scraper](https://github.com/adipasquale/pop-scraper).
 
 ### Republication des données sources
 
