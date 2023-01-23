@@ -20,3 +20,15 @@ reponse 10800 IN TXT "v=spf1 include:spf.sendinblue.com mx ~all"
 
 # repeated for reponse-staging and reponse-loophole
 ```
+
+## Configuration des webhooks sur Send In Blue
+
+uniquement accessible via l'API de SIB cf `scripts/create_sib_webhooks.sh`
+
+- reponse.collectifobjets.org -> https://collectifobjets.beta.gouv.fr/api/v3/inbound_emails
+- reponse-staging.collectifobjets.org️ -> https://staging.collectifobjets.org/api/v3/inbound_emails
+- reponse-loophole.collectifobjets.org -> https://collectifobjets-mail-inbound.loophole.site
+
+## Développement en local
+
+`make tunnel` : expose la route `localhost/api/v3/inbound_emails` sur l'URL publique https://collectifobjets-mail-inbound.loophole.site grace a [loophole](https://loophole.cloud/) 
